@@ -19,7 +19,10 @@ const bodyFont = Space_Grotesk({
 
 export const metadata: Metadata = {
   title: "BoxSystem Performance",
-  description: "Fitness-first coaching and boxing skill development for real-world performance."
+  description: "Fitness-first coaching and boxing skill development for real-world performance.",
+  icons: {
+    icon: "/icon.png"
+  }
 };
 
 export default function RootLayout({
