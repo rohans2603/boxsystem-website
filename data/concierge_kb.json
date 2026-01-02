@@ -1,0 +1,115 @@
+[
+  {
+    "id": "general",
+    "title": "General",
+    "tags": ["help", "program", "concierge", "question"],
+    "summary": "I can guide you on fitness programming, boxing foundations, conditioning, and recovery.",
+    "details": [
+      "Tell me your goal and training background so I can point you to the best plan."
+    ],
+    "clarifyingQuestions": [
+      "What is your primary goal right now?",
+      "How many days per week can you train?"
+    ],
+    "recommendedPrograms": [
+      { "label": "Fitness Tracks", "href": "/programs#strength-conditioning" },
+      { "label": "Boxing Fundamentals", "href": "/programs#fundamentals" }
+    ]
+  },
+  {
+    "id": "boxing-safety",
+    "title": "Boxing safety",
+    "tags": ["sparring", "safety", "head", "injury", "contact"],
+    "summary": "Boxing should be learned with safety first: controlled intensity, proper gear, and readiness checks.",
+    "details": [
+      "Start with stance, guard, footwork, and defense before adding speed or contact.",
+      "Sparring is optional and only for athletes who demonstrate control and conditioning."
+    ],
+    "clarifyingQuestions": [
+      "Have you trained boxing basics before?",
+      "Are you looking for fitness conditioning or actual sparring prep?"
+    ],
+    "recommendedPrograms": [
+      { "label": "Fundamentals", "href": "/programs#fundamentals" },
+      { "label": "Sparring Prep", "href": "/programs#sparring-prep" }
+    ],
+    "disclaimers": [
+      "Sparring has inherent risk. Always use protective gear and qualified coaching.",
+      "Not medical advice. Consult a professional if you have injuries or concerns."
+    ]
+  },
+  {
+    "id": "beginner-roadmap",
+    "title": "Beginner roadmap",
+    "tags": ["beginner", "start", "new", "roadmap"],
+    "summary": "Start with a fitness base, then build boxing fundamentals before adding combinations.",
+    "details": [
+      "Weeks 1-4: conditioning, mobility, and stance/guard drills.",
+      "Weeks 5-8: footwork, basic combinations, and defensive mechanics."
+    ],
+    "clarifyingQuestions": [
+      "Do you have access to a gym or training space?",
+      "Do you want fitness focus or boxing focus first?"
+    ],
+    "recommendedPrograms": [
+      { "label": "Strength & Conditioning", "href": "/programs#strength-conditioning" },
+      { "label": "Fundamentals", "href": "/programs#fundamentals" }
+    ]
+  },
+  {
+    "id": "conditioning-guidelines",
+    "title": "Conditioning guidelines",
+    "tags": ["conditioning", "engine", "stamina", "cardio"],
+    "summary": "Conditioning should blend aerobic base, strength endurance, and short power intervals.",
+    "details": [
+      "Aim for 2-3 conditioning sessions per week, scaled to recovery and strength work.",
+      "Mix tempo intervals with long steady work to build a durable engine."
+    ],
+    "clarifyingQuestions": [
+      "What does your current weekly training look like?",
+      "Do you need fat loss or performance conditioning?"
+    ],
+    "recommendedPrograms": [
+      { "label": "Athletic Performance", "href": "/programs#athletic-performance" },
+      { "label": "Fat Loss / Recomp", "href": "/programs#body-recomp" }
+    ]
+  },
+  {
+    "id": "training-frequency",
+    "title": "Training frequency",
+    "tags": ["frequency", "schedule", "days", "week"],
+    "summary": "Most athletes make strong progress with 3-5 training days per week.",
+    "details": [
+      "Balance strength, conditioning, and technical work with at least 1-2 full recovery days.",
+      "Quality sessions beat volume. Recovery is part of the plan."
+    ],
+    "clarifyingQuestions": [
+      "How many days can you realistically train each week?",
+      "Do you prefer longer sessions or shorter ones?"
+    ],
+    "recommendedPrograms": [
+      { "label": "Strength & Conditioning", "href": "/programs#strength-conditioning" },
+      { "label": "Technique + Combos", "href": "/programs#technique-combos" }
+    ]
+  },
+  {
+    "id": "recovery",
+    "title": "Recovery",
+    "tags": ["recovery", "sleep", "rest", "soreness"],
+    "summary": "Recovery drives results: sleep, hydration, and lower-intensity movement matter.",
+    "details": [
+      "Aim for 7-9 hours of sleep and consistent hydration.",
+      "Light mobility or zone-2 work helps you recover faster without adding stress."
+    ],
+    "clarifyingQuestions": [
+      "How many hours of sleep do you get on average?",
+      "Do you want recovery habits or training adjustments?"
+    ],
+    "recommendedPrograms": [
+      { "label": "Performance Coaching", "href": "/contact" }
+    ],
+    "disclaimers": [
+      "Not medical advice. Consult a healthcare professional for medical concerns."
+    ]
+  }
+]

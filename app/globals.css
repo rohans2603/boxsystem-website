@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(27, 45, 78, 0.6), transparent 55%),
+    radial-gradient(circle at 20% 10%, rgba(79, 124, 170, 0.25), transparent 40%),
+    linear-gradient(180deg, #06090f 0%, #0a0f17 55%, #05080d 100%);
+  color: #e8f2ff;
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.04), transparent 35%),
+    radial-gradient(circle at 90% 30%, rgba(255, 255, 255, 0.03), transparent 40%),
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0, rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 6px);
+  mix-blend-mode: screen;
+  opacity: 0.35;
+  z-index: 0;
+}
+
+main, header, footer, section {
+  position: relative;
+  z-index: 1;
+}
+
+::selection {
+  background: rgba(169, 198, 255, 0.25);
+}
+
+.gradient-border {
+  border: 1px solid rgba(109, 122, 144, 0.35);
+  background: linear-gradient(160deg, rgba(13, 18, 29, 0.95), rgba(7, 10, 16, 0.95));
+}
+
+.glow-ring {
+  box-shadow: 0 0 35px rgba(97, 145, 255, 0.2);
+}
+
+.text-shadow {
+  text-shadow: 0 2px 28px rgba(7, 14, 26, 0.6);
+}
